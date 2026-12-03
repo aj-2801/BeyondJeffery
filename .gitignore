@@ -1,8 +1,8 @@
 # Source code withheld until publication
 src/
 
-# docs folder (containing theory and numerics documentation) withheld for some time
-docs/
+# # docs folder (containing theory and numerics documentation) withheld for some time
+# docs/
 
 # Compiled Fortran files
 *.o
