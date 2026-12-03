@@ -91,7 +91,7 @@ The matching coefficients depend on the local diameter Reynolds number based on 
 
 $$Re_{D\perp}^{\mathrm{rel}}(s)=\frac{\left|(\mathbf{I}-\mathbf{p}\mathbf{p})\cdot\mathbf{u}^{\infty,\mathrm{rel}}(sl\mathbf{p})\right|D(s)}{\nu},\qquad D(s)=2a(s).$$
 
-These coefficients incorporate finite-inertia effects at the scale of the fiber diameter (see Joshi et. al. arXiv: 2607.02993 [physics.flu-dyn]). 
+These coefficients incorporate finite-inertia effects at the scale of the fiber diameter (see Joshi et al. arXiv: 2607.02993 [physics.flu-dyn]). 
 
 ## 5. Fourier-space outer problem
 
@@ -121,7 +121,7 @@ $$\widehat{\mathbf{F}}(\mathbf{k},t)=\int_{-1}^{1}\mathbf{f}(s,t)e^{-2\pi i\math
 
 ## 6. Method of characteristics
 
-The hyperbolic velocity disturbance PDE is solved using the method of charactersistics. The wave vector evolves along characteristics according to
+The hyperbolic velocity disturbance PDE is solved using the method of characteristics. The wave vector evolves along characteristics according to
 
 $$\frac{d\mathbf{k}}{d\tau}=-\mathbf{\Gamma}_R\cdot\mathbf{k}.$$
 

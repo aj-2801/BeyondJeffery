@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the inertial slender-body theory paper listed under references."
+title: "BeyondJeffery: finite-inertia dynamics of slender fibers in general linear flows"
+type: software
+authors:
+  - family-names: Joshi
+    given-names: Anmol
+    affiliation: Cornell University
+  - family-names: Koch
+    given-names: Donald L.
+    affiliation: Cornell University
+repository-code: "https://github.com/aj-2801/BeyondJeffery"
+url: "https://github.com/aj-2801/BeyondJeffery"
+abstract: "Inertial slender-body theory solver for a rigid slender fiber translating and rotating in a general linear flow at finite Reynolds number. A transient linearized Navier-Stokes outer solution, computed in Fourier space along wave-vector characteristics, is matched to a quasi-two-dimensional Navier-Stokes inner solution. Fortran with MPI. The source code will be released when the associated paper is published."
+keywords:
+  - slender-body theory
+  - Jeffery orbits
+  - fluid inertia
+  - fiber suspensions
+  - sedimentation
+  - simple shear flow
+  - extensional flow
+  - Fortran
+  - MPI
+references:
+  - type: article
+    title: "An inertial slender-body theory"
+    authors:
+      - family-names: Joshi
+        given-names: Anmol
+      - family-names: Roy
+        given-names: Anubhab
+      - family-names: Sharma
+        given-names: Arjun
+      - family-names: Koch
+        given-names: Donald L.
+    year: 2026
+    journal: "arXiv preprint"
+    doi: 10.48550/arXiv.2607.02993
+    url: "https://arxiv.org/abs/2607.02993"
