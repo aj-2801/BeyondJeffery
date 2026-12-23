@@ -150,7 +150,7 @@ The namelist sets the MPI decomposition, time step and end time, restart options
 
 ## Publications
 
-- A. Joshi and D. L. Koch, *Inertial slender-body theory for a particle translating and rotating in a linear velocity field*, in preparation (2026). The theory implemented in this code.
+- A. Joshi and D. L. Koch, *Inertial slender-body theory for a particle translating and rotating in a linear velocity field*, [arXiv:2612.27686](https://arxiv.org/abs/2612.27686) (2026). The theory implemented in this code.
 - A. Joshi, A. Roy, A. Sharma and D. L. Koch, *An inertial slender-body theory*, [arXiv:2607.02993](https://arxiv.org/abs/2607.02993) (2026). The steady-translation theory that this code extends, including the inner matching coefficients.
 
 **Companion code:** [Fiber_DNS_SBT](https://github.com/aj-2801/Fiber_DNS_SBT) couples the same inertial SBT to a pseudo-spectral DNS to simulate many fibers settling through homogeneous isotropic turbulence, with two-way coupling.
