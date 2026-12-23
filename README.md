@@ -9,8 +9,8 @@
   <img alt="Fortran" src="https://img.shields.io/badge/Fortran-90%2B-734F96?logo=fortran&logoColor=white">
   <img alt="MPI" src="https://img.shields.io/badge/parallel-MPI-0B5394">
   <img alt="Method" src="https://img.shields.io/badge/method-inertial%20SBT%20%2B%20Fourier%20characteristics-2E7D32">
-  <a href="https://arxiv.org/abs/2607.02993"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2607.02993-B31B1B?logo=arxiv&logoColor=white"></a>
-  <img alt="Source" src="https://img.shields.io/badge/source-released%20on%20publication-lightgrey">
+  <a href="https://arxiv.org/abs/2612.27686"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-2612.27686-B31B1B?logo=arxiv&logoColor=white"></a>
+  <img alt="Source" src="https://img.shields.io/badge/source-released%20on%20journal%20publication-lightgrey">
 </p>
 
 <p align="center">
@@ -57,7 +57,7 @@ In 1922 Jeffery showed that a rigid ellipsoid in Stokes flow rotates on closed, 
 
 <p align="center"><img src="media/sbt_concept.png" width="80%" alt="Standard, weakly inertial and inertial slender-body theory compared through their inner and outer regions"></p>
 
-<sub>Slender-body theories split the flow into an outer region at the scale of the fiber length and an inner region at the scale of the diameter. Standard SBT (Batchelor) uses Stokes flow in both; weakly inertial SBT (Khayat &amp; Cox) adds inertia in the outer region only. The inertial SBT of <a href="https://arxiv.org/abs/2607.02993">Joshi et al.</a> (right) also keeps inertia in the inner region, through a two-dimensional Navier–Stokes solution, for a fiber translating steadily. <b>This code extends it to a fiber that translates and rotates in a time-dependent linear flow:</b> the outer problem becomes the transient linearized Navier–Stokes equations in a frame attached to the fiber, including convection by the imposed flow.</sub>
+<sub>Slender-body theories split the flow into an outer region at the scale of the fiber length and an inner region at the scale of the diameter. Standard SBT (Batchelor) uses Stokes flow in both; weakly inertial SBT (Khayat &amp; Cox) adds inertia in the outer region only. The inertial SBT of <a href="https://arxiv.org/abs/2607.02993">Joshi et al.</a> (right) also keeps inertia in the inner region, through a two-dimensional Navier–Stokes solution, for a fiber translating steadily. <b>This code extends it to a fiber that translates and rotates in a time-dependent linear flow</b> (<a href="https://arxiv.org/abs/2612.27686">Joshi &amp; Koch</a>): the outer problem becomes the transient linearized Navier–Stokes equations in a frame attached to the fiber, including convection by the imposed flow.</sub>
 
 ```mermaid
 flowchart TB
@@ -103,7 +103,7 @@ The full formulation is in [`docs/theory.md`](docs/theory.md), the discretizatio
 | **Grid and quadrature** | Spherical (k, θ, φ) Fourier grid with radial clustering near k = 0; Simpson's rule on uniform and non-uniform spacing; velocity evaluated only on the fiber axis |
 | **Parallelism** | MPI decomposition of the Fourier grid in all three directions, with the inverse transform reduced across ranks |
 | **Validated against** | Jeffery's rotation rate as Re → 0 (within 1% at Re<sub>E</sub> = 0.1), small-Re<sub>Γ</sub> asymptotic theory in shear, and the settling-fiber experiments of Roy et al. (2019) |
-| **Code** | About 2,300 lines of Fortran (source released on publication, see [Code availability](#code-availability)) |
+| **Code** | About 2,300 lines of Fortran (source to be released on journal publication, see [Code availability](#code-availability)) |
 
 ## Repository contents
 
@@ -122,7 +122,7 @@ The full formulation is in [`docs/theory.md`](docs/theory.md), the discretizatio
 
 ## Code availability
 
-The Fortran source is kept in a private repository until the associated paper is published, and will be released here afterwards. This repository already holds the full theoretical and numerical documentation, a representative input file, example results and the build and run scripts. If you would like to use the code for research before then, please get in touch.
+The paper describing the theory implemented in this code is available as [arXiv:2612.27686](https://arxiv.org/abs/2612.27686) and has been submitted to the *Journal of Fluid Mechanics*. The Fortran source is kept in a private repository for now and will be released here once that paper has been published in the journal. This repository already holds the full theoretical and numerical documentation, a representative input file, example results and the build and run scripts. If you would like to use the code for research before then, please get in touch.
 
 <details>
 <summary><b>Build and run (once the source is released)</b></summary>
@@ -150,14 +150,14 @@ The namelist sets the MPI decomposition, time step and end time, restart options
 
 ## Publications
 
-- A. Joshi and D. L. Koch, *Inertial slender-body theory for a particle translating and rotating in a linear velocity field*, [arXiv:2612.27686](https://arxiv.org/abs/2612.27686) (2026). The theory implemented in this code.
+- A. Joshi and D. L. Koch, *Inertial slender-body theory for a particle translating and rotating in a linear velocity field*, [arXiv:2612.27686](https://arxiv.org/abs/2612.27686) (2026), submitted to the *Journal of Fluid Mechanics*. The theory implemented in this code.
 - A. Joshi, A. Roy, A. Sharma and D. L. Koch, *An inertial slender-body theory*, [arXiv:2607.02993](https://arxiv.org/abs/2607.02993) (2026). The steady-translation theory that this code extends, including the inner matching coefficients.
 
 **Companion code:** [Fiber_DNS_SBT](https://github.com/aj-2801/Fiber_DNS_SBT) couples the same inertial SBT to a pseudo-spectral DNS to simulate many fibers settling through homogeneous isotropic turbulence, with two-way coupling.
 
 ## Citation
 
-If this work is useful to you, please cite the papers above. GitHub's **Cite this repository** button (generated from [`CITATION.cff`](CITATION.cff)) gives a citation for the code; it will be updated when the linear-flow paper appears.
+If this work is useful to you, please cite the papers above. GitHub's **Cite this repository** button (generated from [`CITATION.cff`](CITATION.cff)) gives a citation for the code; it will be updated with the journal reference once the linear-flow paper is published.
 
 ## Authors
 
